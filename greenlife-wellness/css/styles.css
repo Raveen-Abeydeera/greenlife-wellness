@@ -1,0 +1,343 @@
+body {
+    font-family: 'PT Sans', sans-serif;
+    background-color: #f8f9fa;
+    color: #40513B;
+}
+.navbar {
+    background-color: #9DC08B;
+    z-index: 1000;
+}
+.navbar.sticky-top {
+    top: 0;
+    position: sticky;
+}
+.navbar-brand, .navbar-nav .nav-link {
+    color: #40513B !important;
+}
+.navbar-nav .nav-link:hover {
+    color: #609966 !important;
+}
+.btn-primary {
+    background-color: #609966;
+    border: none;
+    color: #EDF1D6;
+}
+.btn-primary:hover {
+    background-color: #40513B;
+}
+.btn-success {
+    background-color: #9DC08B;
+    border: none;
+    color: #EDF1D6;
+}
+.btn-success:hover {
+    background-color: #609966;
+}
+.btn-success:disabled {
+    background-color: #bfcdb2;
+    cursor: not-allowed;
+}
+.hero-section {
+    position: relative;
+    text-align: center;
+    color: #EDF1D6;
+    padding: 100px 0;
+    margin-top: 0;
+}
+.hero-image {
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    animation: fadeIn 2s ease-in;
+}
+.hero-content {
+    position: relative;
+    z-index: 1;
+    background: rgba(64, 81, 59, 0.5);
+    padding: 20px;
+    border-radius: 10px;
+}
+@keyframes fadeIn {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+}
+.service-card, .therapist-card, .program-card, .card {
+    transition: transform 0.3s;
+    padding: 20px;
+    background: #EDF1D6;
+    border: 1px solid #9DC08B;
+    border-radius: 10px;
+    margin: 15px;
+    text-align: center;
+    color: #40513B;
+    height: 100%;
+}
+.service-card:hover, .therapist-card:hover, .program-card:hover, .card:hover {
+    transform: scale(1.05);
+    border-color: #609966;
+}
+.service-image, .therapist-image, .program-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+.icon {
+    font-family: 'bootstrap-icons' !important;
+    font-size: 1.5rem;
+    color: #609966;
+    margin-right: 8px;
+    transition: color 0.3s;
+    display: inline-block !important;
+    line-height: 1;
+    visibility: visible !important;
+}
+.icon:hover {
+    color: #40513B;
+}
+.container {
+    max-width: 1200px;
+}
+.navbar-nav .nav-link i {
+    color: #609966;
+    margin-right: 5px;
+}
+.form-label i {
+    color: #609966;
+}
+.form-control {
+    background-color: #EDF1D6;
+    color: #40513B;
+    border-color: #9DC08B;
+}
+.form-control:focus {
+    border-color: #609966;
+    box-shadow: 0 0 5px rgba(96, 153, 102, 0.5);
+}
+.footer {
+    background-color: #40513B;
+    color: #EDF1D6;
+}
+.footer h5, .footer h6 {
+    color: #EDF1D6;
+}
+.footer .text-muted {
+    color: #9DC08B !important;
+}
+.footer a.text-muted:hover {
+    color: #609966 !important;
+}
+.footer i {
+    color: #609966;
+    transition: color 0.3s;
+    font-size: 1.5rem;
+}
+.footer i:hover {
+    color: #9DC08B;
+}
+.footer .copyright {
+    color: #EDF1D6;
+    font-size: 0.9rem;
+    margin-top: 20px;
+}
+.accordion-item {
+    background-color: #EDF1D6;
+    border: 1px solid #9DC08B;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+.accordion-button {
+    background-color: #9DC08B;
+    color: #40513B;
+    font-weight: bold;
+}
+.accordion-button:not(.collapsed) {
+    background-color: #609966;
+    color: #EDF1D6;
+}
+.accordion-button:focus {
+    box-shadow: none;
+    border-color: #609966;
+}
+.accordion-body {
+    background-color: #EDF1D6;
+    color: #40513B;
+}
+.program-image {
+    max-width: 100%;
+    border-radius: 10px;
+    object-fit: cover;
+}
+/* Chatbot Styles */
+.chatbot-icon {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #60996600;
+    color: #EDF1D6;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 1000;
+    transition: background-color 0.3s;
+}
+.chatbot-icon:hover {
+    background-color: #40513B;
+}
+.chatbot-icon i {
+    font-size: 2rem;
+}
+.chatbot-messages {
+    max-height: 300px;
+    overflow-y: auto;
+    margin-bottom: 15px;
+    padding: 10px;
+    background-color: #EDF1D6;
+    border-radius: 10px;
+}
+.bot-message, .user-message {
+    margin: 5px 0;
+    padding: 8px 12px;
+    border-radius: 8px;
+}
+.bot-message {
+    background-color: #9DC08B;
+    color: #40513B;
+    text-align: left;
+}
+.user-message {
+    background-color: #609966;
+    color: #EDF1D6;
+    text-align: right;
+}
+.modal-content {
+    background-color: #EDF1D6;
+    color: #40513B;
+    border: 1px solid #9DC08B;
+}
+.modal-header {
+    background-color: #9DC08B;
+    color: #40513B;
+}
+.modal-header .btn-close {
+    filter: invert(1);
+}
+
+.time-slots-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.time-slot {
+    padding: 8px 12px;
+    border: 2px solid #9DC08B;
+    border-radius: 5px;
+    background-color: white;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.time-slot:hover {
+    background-color: #9DC08B;
+    color: white;
+}
+
+.time-slot.selected {
+    background-color: #609966;
+    color: white;
+    border-color: #40513B;
+}
+
+.time-slot.unavailable {
+    background-color: #f8d7da;
+    color: #721c24;
+    border-color: #f5c6cb;
+    cursor: not-allowed;
+}
+
+.password-strength .progress-bar {
+    transition: width 0.3s ease;
+}
+
+.password-strength-text {
+    font-size: 0.75rem;
+}
+
+h2, h4 {
+  color: #212529;
+}
+
+.badge {
+  border-radius: 20px;
+  font-size: 0.8rem;
+}
+
+/* Circular therapist images */
+.therapist-image-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 1rem;
+    width: 100%;
+}
+
+.therapist-circle-image {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #9DC08B;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.therapist-card:hover .therapist-circle-image {
+    border-color: #609966;
+    transform: scale(1.05);
+}
+
+/* Center content in therapist cards */
+.therapist-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 25px 15px;
+}
+
+.therapist-card h3 {
+    margin-top: 15px;
+    color: #40513B;
+    font-weight: bold;
+}
+
+.therapist-card p {
+    margin-bottom: 5px;
+}
+
+.therapist-card .icon {
+    margin-top: 10px;
+    font-size: 2rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .therapist-circle-image {
+        width: 120px;
+        height: 120px;
+    }
+    
+    .therapist-card {
+        margin: 10px 0;
+    }
+}
